@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#020610">
+<meta name="description" content="点一句客气话，听一句打工人心声。圣诞雪橇、3D 粒子、粤语 AI 喜剧，发癫版含粗口。">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="打工人圣诞树 · 粤语发癫专线">
+<meta property="og:description" content="前面五十米，请准备转……转工呀！点开圣诞树听粤语。AI 合成，含粗口。">
+<meta property="og:image" content="https://xiaoheikejiliu.github.io/santa-hotline/share.jpg">
+<meta property="og:url" content="https://xiaoheikejiliu.github.io/santa-hotline/">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<title>打工人圣诞树 · 粤语发癫专线</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath d='M15 0l4 10 11 1-8 7 2 11-9-6-9 6 2-11-8-7 11-1z' fill='%23ffcd59'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Wish;src:url(data:font/woff2;base64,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) format("woff2");font-display:swap}
+:root{--line:#d4e6ff36;--gold:#f5d393;--edge:clamp(22px,3.6vw,80px);--y:clamp(22px,4.5vh,66px);--bottom:clamp(14px,3.5vh,51px);--glass:#0a142a97;color-scheme:dark;font:15px/1.45 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:#f5f3ef;background:#020615}
+*{box-sizing:border-box}
+html,body{margin:0;overflow:hidden;height:100%;width:100%;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
+body{background:linear-gradient(180deg,#040a1a 0%,#020818 73%,#091632 81%,#020716 99%);isolation:isolate}
+button{font:inherit;border:none;color:inherit;background:none;padding:0;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:9px;transition:color .22s,background .22s,transform .22s,border-color .22s;white-space:nowrap;touch-action:manipulation}
+button:active{transform:translateY(2px)}
+button:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+button:disabled{opacity:.6;cursor:default}
+[hidden]{display:none!important}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;display:block;flex-shrink:0}
+#land{width:100%;height:100%;position:absolute;top:-11%;left:0;object-fit:fill;pointer-events:none;mask-image:linear-gradient(#000 80%,#000c 91%,transparent 100%);-webkit-mask-image:linear-gradient(#000 80%,#000c 91%,transparent 100%)}
+#haze{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse 40% 57% at 50% 46%,#09484b43,transparent 81%),linear-gradient(0deg,#0308174a,transparent 19%)}
+#webgl{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#webgl:active{cursor:grabbing}
+#controls{position:fixed;inset:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);pointer-events:none;}
+#controls button,#controls .glass, #controls video{pointer-events:auto}
+h1,p{margin:0}
+header{position:absolute;top:var(--y);left:var(--edge);text-align:center;width:max-content;color:var(--gold);text-shadow:0 2px 22px #fbbc4d32}
+header h1{font:normal clamp(41px,min(4.2vw,6.2vh),86px)/1.26 Wish,serif;color:#ffe4b2;background:linear-gradient(170deg,#f7d687 10%,#fff6d4 42%,#f0ba67 87%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;padding:0 .085em .02em;transform:rotate(-3deg)}
+header p{margin-top:.28rem;font:400 clamp(12px,min(1.21vw,1.87vh),20px)/1.22 "Songti SC","STSong","SimSun",serif;letter-spacing:.32em;display:flex;align-items:center;justify-content:center;gap:1em;color:#f0dfc1}
+header p:before,header p:after{content:'';width:30px;height:1px;background:linear-gradient(90deg,transparent,#f7cd8380)}
+header p:after{transform:rotate(180deg)}
+.glass,dialog{border:1px solid var(--line);background:linear-gradient(130deg,#a5cfff0c,transparent 55%),var(--glass);backdrop-filter:blur(20px) saturate(1.1);-webkit-backdrop-filter:blur(20px) saturate(1.1);box-shadow:inset 0 1px #ffffff08,0 8px 35px #0003}
+#tools{position:absolute;top:var(--y);right:var(--edge);display:flex;gap:12px;align-items:center;--round:46px}
+.round{width:var(--round,44px);height:var(--round,44px);border-radius:50%}
+.main{height:var(--round,44px);border-radius:60px;background:linear-gradient(115deg,#fff1ca,#efbf76);font-weight:600;letter-spacing:.05em;font-size:14px;color:#38240e;padding:0 23px;box-shadow:0 2px 24px #fbbe541e,inset 0 1px #fff8}
+.main svg{stroke-width:1.95}
+#camera[aria-pressed=true]{background:#1c282f;border:1px solid #9eb7b77a;color:#fff}
+#camera[aria-pressed=true]:after{content:'';width:7px;height:7px;background:#77ffd7;box-shadow:0 0 7px #76ffaf;border-radius:100%}
+#sound[aria-pressed=true]{color:var(--gold);border-color:#f9cd8aaa}
+#sound[aria-pressed=true] .slash{display:none}
+#bar,#help,#zoom{position:absolute;bottom:var(--bottom);height:58px;display:flex;align-items:center}
+#bar{left:50%;transform:translateX(-50%);border-radius:48px;padding:6px 8px;gap:4px;background-color:#091327bd}
+#bar b,#zoom b{width:1px;height:18px;display:block;background:#a1b6ca40}
+#bar button{height:100%;border-radius:30px;font-size:14px;letter-spacing:.055em;min-width:133px;padding:0 17px;font-weight:500}
+#bar button svg{width:20px;height:20px;color:#edd8ac}
+#bar button[aria-pressed=true]{color:#ffdc90;}
+#bar button[aria-pressed=true] svg{color:#ffcd6e}
+#bar button[aria-pressed=true]:after{content:'';height:5px;width:5px;background:#ffd37c;box-shadow:0 0 8px #ffa51b;border-radius:100%;margin-left:-2px}
+#help{left:var(--edge);color:#dee6f3e6;font-size:13px;letter-spacing:.07em;text-shadow:0 2px 4px #010511}
+#help svg{width:19px}
+#zoom{right:var(--edge);gap:10px}
+#zoom .glass{border-radius:40px;height:44px;display:flex;align-items:center;justify-content:center}
+#zoom button{height:44px;width:42px;color:#e8ebf5;border-radius:50%}
+#zoom svg{width:18px}
+#zoom b{height:14px}
+#hint{position:absolute;bottom:calc(var(--bottom) + 83px);left:50%;transform:translateX(-50%);padding:10px 20px;border-radius:22px;background:#061126de;color:#fff2d5;text-align:center;width:max-content;max-width:90vw;font-size:14px;transition:opacity .34s;opacity:0;border:1px solid #fff2;z-index:5}
+#hint.visible{opacity:1}
+#sensor{width:230px;position:absolute;right:var(--edge);top:calc(var(--y) + 67px);background:#091428e0;border-radius:20px;overflow:hidden;padding:7px;box-shadow:0 10px 40px #0004}
+#vision{position:relative;aspect-ratio:4/3;width:100%;background:#0009;border-radius:14px;overflow:hidden}
+#sensor video,#sensor canvas{width:100%;height:100%;object-fit:cover;transform:scaleX(-1);position:absolute;inset:0}
+#sensor button,#bless button{position:absolute;top:10px;right:10px;width:30px;height:30px;background:#0009;border-radius:50%;z-index:2}
+#sensor button svg,#bless button svg{width:16px}
+#status{font-size:14px;letter-spacing:.08em;color:var(--gold);text-align:center;display:block;padding:10px 0 5px}
+#sensor p{font-size:12px;text-align:center;color:#ccd4e0;line-height:1.8;padding-bottom:5px}
+#bless{position:absolute;bottom:calc(var(--bottom) + 86px);left:50%;transform:translateX(-50%);background-color:#060f22dd;text-align:center;width:max-content;max-width:min(94vw,580px);border-radius:23px;padding:15px 52px 18px;border-color:#e1b76766;animation:reveal .4s ease-out}
+@keyframes reveal{from{opacity:0;translate:0 9px}}
+#bless small{display:block;font-size:13px;color:var(--gold);letter-spacing:1.35px}
+#bless p{font-weight:500;font-size:clamp(15px,1.35vw,20px);margin-top:6px;color:#fff4e0;line-height:1.6;letter-spacing:.06em}
+dialog{color:#eff2f7;background-color:#081424f5;padding:28px 32px 25px;width:min(435px,92vw);margin:auto;border-radius:26px;user-select:text;max-height:90dvh}
+dialog::backdrop{background:#0006137a;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+h2{margin:0;font:500 23px/1.5 "Songti SC","STSong",serif;color:#ffdd96;letter-spacing:.09em}
+#close{position:absolute;right:20px;top:20px;background:#ffffff0c;--round:38px}
+dl{display:grid;grid-template-columns:max-content 1fr;row-gap:15px;column-gap:24px;font-size:14px;margin:19px 0 14px;}
+dt{color:#f3deb6;font-weight:500}dd{margin:0;color:#e0e4ed}
+dialog p{font-size:13px;color:#abbacc;line-height:1.75}
+#custom{margin:19px 0 13px;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+#custom button{font-size:13px;color:#ffe1a1;border-radius:22px;background:#f9c86e0d;border:1px solid #f2d58b69;padding:8px 15px}
+#custom output{font-size:12px;color:#bccad5;max-width:220px;overflow:hidden;text-overflow:ellipsis}
+#problem{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);padding:24px;text-align:center;border-radius:20px;line-height:2}
+@media(hover:hover){button:hover{color:#ffdc93!important;background-color:#ffe3a915!important;border-color:#f2dbb095!important}.main:hover{background:#ffe6ab;color:#221d11!important;transform:translateY(-2px)}#help:hover{background:none!important}}
+@media(max-width:950px){
+ :root{--edge:26px;--y:28px}
+ #tools{gap:9px;--round:41px}
+ #bar button{min-width:110px;padding:0 9px;font-size:13px;gap:7px}#zoom{gap:5px}#zoom button{width:37px;height:37px}#zoom .glass{height:37px}#help span{display:none}
+ #sensor{top:calc(var(--y) + 56px);width:185px}
+}
+@media(max-width:720px),(max-aspect-ratio:4/5){
+ :root{--edge:5vw;--y:3.2vh;--bottom:max(15px,3.3vh)}
+ header{top:calc(var(--y) + 55px);left:50%;transform:translateX(-50%)}
+ header h1{font-size:clamp(32px,9.67vw,54px)}
+ header p{font-size:clamp(11px,2.8vw,14px);margin-top:3px;letter-spacing:.34em}
+ #tools{left:var(--edge);right:var(--edge);--round:40px;gap:9px}
+ #camera{order:1;margin-left:auto;padding:0 15px;letter-spacing:.02em;font-size:13px}
+ #tools svg{width:19px}
+ #help{top:var(--y);bottom:auto;left:calc(var(--edge) + 98px);height:40px;width:40px;border:1px solid var(--line);border-radius:50%;background:var(--glass)}
+ #bar{max-width:94vw;width:max-content;padding:6px;border-radius:40px;height:52px}
+ #bar button{min-width:auto;padding:0 2.5vw;font-size:13px;gap:6px;letter-spacing:.03em}
+ #bar button svg{height:18px;width:18px}
+ #bar button[aria-pressed=true]:after{display:none}
+ #zoom{height:38px;right:50%;transform:translateX(50%);bottom:calc(var(--bottom) + 65px);gap:11px}
+ #zoom .glass{background-color:#040b1d61;border-color:#fff2}
+ #zoom button{width:38px}
+ #zoom button svg{width:16px}
+ #hint,#bless{bottom:calc(var(--bottom) + 115px)}
+ #bless{padding:12px 34px 15px;border-radius:18px}
+ #bless button{top:5px;right:5px}
+ #bless small{font-size:12px;letter-spacing:.3px}
+ #sensor{top:calc(var(--y) + 50px);right:var(--edge);width:min(37vw,180px);padding:4px;border-radius:15px}
+ #sensor button{width:23px;height:23px;right:7px;top:7px}
+ #sensor p{display:none}
+ #status{padding:6px 0 3px;font-size:12px}
+ body.tracking header{opacity:0}
+}
+@media(max-aspect-ratio:4/5){
+ #land{top:6%;height:82%;width:154%;left:-27%;mask-image:linear-gradient(transparent,#000 24%,#000 83%,transparent 100%);-webkit-mask-image:linear-gradient(transparent,#000 24%,#000 83%,transparent 100%)}
+ #haze{background:linear-gradient(#04091a,#02071400 20%)}
+}
+@media(max-width:359px){#bar button{font-size:12px;padding:0 1.9vw;gap:4px}#camera{padding:0 12px}#tools{--round:36px}#help{left:calc(var(--edge) + 90px);width:36px;height:36px}}
+@media(max-aspect-ratio:4/5) and (min-aspect-ratio:54/100){
+ header{top:calc(var(--y) + 53px)}
+ header h1{font-size:clamp(29px,5vh,50px)}
+ header p{margin:0}
+}
+@media(orientation:landscape) and (max-height:585px){
+ :root{--edge:20px;--y:18px;--bottom:14px}
+ header{top:var(--y);left:var(--edge);transform:none}
+ header h1{font-size:clamp(25px,4vw,35px)}
+ header p{font-size:10px}
+ #tools{left:auto;--round:34px;gap:7px}
+ #camera{font-size:12px;padding:0 12px;order:0}
+ #bar,#help,#zoom{height:40px;top:auto;bottom:var(--bottom)}
+ #bar{padding:3px 5px}#bar button{font-size:12px;padding:0 7px;min-width:auto}#bar button svg{width:16px;height:16px}
+ #zoom{right:var(--edge);transform:none;gap:3px}
+ #zoom .glass{height:34px}#zoom button{height:32px;width:32px}
+ #help{left:var(--edge);background:none;border:0}
+ #sensor{width:145px;top:62px}#sensor p{display:none}
+}
+@media (min-width:721px) and (max-width:950px) and (min-aspect-ratio:4/5) and (max-aspect-ratio:11/10) and (min-height:590px){
+ header h1{font-size:36px}
+ #tools{--round:40px}
+}
+@media (max-width:640px) and (orientation:landscape){#zoom .glass:first-child{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#camera[aria-pressed=true]:hover{color:#fff!important;background:#223d42!important}
+header p{font-size:clamp(14px,min(1.44vw,2.21vh),24px);letter-spacing:.40em;font-weight:500}
+header aside{color:#e7e7ecbf;letter-spacing:.18em;font-size:clamp(11px,.94vw,15px);font-weight:350;margin:.9em 0 0}
+#dedication{position:absolute;left:50%;bottom:calc(var(--bottom) + 75px);transform:translateX(-50%);font:400 clamp(12px,1.65vh,18px)/1.4 "Songti SC",SimSun,serif;letter-spacing:.12em;color:#ffe8bc;white-space:nowrap;filter:drop-shadow(0 1px 3px #030a1d) drop-shadow(0 0 9px #000)}
+#dedication:before,#dedication:after{content:"✦";display:inline-block;font-size:.78em;margin:0 11px;color:#efb763}
+#voice i{position:relative;width:31px;height:31px;overflow:hidden;border-radius:50%;outline:1px solid #ffc475ad;box-shadow:0 0 12px #f18b1232}
+#actor{position:absolute;height:215%;width:auto;left:50%;top:50%;transform:translate(-42%,-33%);max-width:none}
+#voice[aria-current]{color:#ffdc90}
+#voice[aria-current] i{outline:2px solid #ffe5a7}
+#bless{display:grid;grid-template-columns:51px auto;gap:6px 14px;align-items:center;text-align:left;left:auto;right:var(--edge);transform:none;bottom:calc(var(--bottom) + 96px);background:linear-gradient(128deg,#2c2533b0,#0a122dd9),#02091cb0;padding:17px 18px 14px;border-radius:21px;width:min(26vw,360px);max-width:none;overflow:hidden;border-color:#e3bc8069;min-width:272px}
+#bless .mug{position:relative;width:51px;height:51px;overflow:hidden;border-radius:50%;border:1px solid #ffc66f96;grid-row:1/span 2}
+#bless img{height:298%;position:absolute;left:50%;top:50%;transform:translate(-41%,-41%)}
+#bless p{grid-column:2;font-size:16px;line-height:1.56;letter-spacing:.034em;margin:0;overflow-wrap:anywhere}
+#bless small{align-self:end;letter-spacing:.09em;color:#ffd891;font-size:12px;line-height:1.4;padding-right:12px}
+#bless nav{display:flex;grid-column:2;align-items:center;gap:14px;margin-top:2px}
+#bless nav button{position:static;width:auto;background:none;border-radius:0;font-size:12px;gap:3px;height:26px;color:#ced8e9}
+#bless nav button svg{width:14px;height:14px}
+#bless #mute{width:25px;height:25px;background:none;color:#eee}
+#bless #mute svg{width:16px;height:16px}
+#progress{position:absolute;bottom:0;left:0;height:2px;width:100%;transform-origin:left;transform:scaleX(0);background:#ffce84;transition:transform .2s linear}
+#accessible{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0 0}
+#accessible button,#origin{display:inline-block;color:#ffdd9d;font-size:13px;padding:4px 7px;border-radius:10px;background:#e9b65710}
+details{margin-top:15px;font-size:14px;color:#ffdfa8}
+summary{cursor:pointer}
+#origin{margin:9px 0 4px;padding:7px 12px}
+#custom{margin:14px 0 10px;padding-top:12px;gap:10px}
+#custom output{letter-spacing:.01em}
+#guide a{color:#e5c181;text-underline-offset:3px}
+#guide dl{row-gap:11px;margin-top:14px}
+#guide h2{font-weight:500}
+#guide .intro{margin-top:7px}
+@media(max-width:1040px),(max-height:675px){
+ header aside{display:none}
+ #voice i{width:26px;height:26px}
+ #dedication{font-size:12px;letter-spacing:.08em;bottom:calc(var(--bottom) + 68px)}
+}
+@media(max-width:1020px) and (min-aspect-ratio:4/5) and (min-height:586px) and (min-width:721px){
+ #bless{top:calc(var(--y) + 57px);bottom:auto;right:21px;padding:13px 16px;width:244px;min-width:0;grid-template-columns:33px auto;gap:3px 10px}
+ #bless .mug{width:34px;height:34px}
+ #bless p{font-size:14px}
+ body.tracking #bless{left:var(--edge);right:auto;top:calc(var(--y) + 112px)}
+}
+@media(max-width:720px),(max-aspect-ratio:4/5){
+ #dedication{bottom:calc(var(--bottom) + 124px);font-size:clamp(11px,3.02vw,16px);letter-spacing:.09em}
+ #dedication:before,#dedication:after{margin:0 5px}
+ #bar button{padding:0 2.1vw}
+ header p{font-size:clamp(12px,3.22vw,16px);letter-spacing:.38em}
+ #bless{width:min(92vw,360px);max-width:92vw;top:calc(var(--y) + 47px);bottom:auto;left:50%;transform:translateX(-50%);right:auto;border-radius:17px;padding:11px 34px 9px 13px;grid-template-columns:42px 1fr;gap:3px 11px}
+ #bless .mug{width:42px;height:42px}
+ #bless small{font-size:11px;line-height:1.15;letter-spacing:.065em}
+ #bless p{font-size:14px;line-height:1.36}
+ #bless nav{margin-top:0}
+ #bless #mute{top:5px;right:5px}
+ #bless nav button{height:21px}
+ body.talking header{visibility:hidden}
+ body.tracking #bless{bottom:calc(var(--bottom) + 63px);top:auto}
+ body.tracking.talking #zoom,body.tracking.talking #dedication{visibility:hidden}
+}
+@media(max-width:359px){#bar button{padding:0 1.6vw}#voice i{width:21px;height:21px}#dedication{letter-spacing:.03em}}
+@media(max-height:685px) and (orientation:portrait){
+ #dedication{display:none}
+ header{top:calc(var(--y) + 44px)}
+ header h1{font-size:28px}
+ #zoom{bottom:calc(var(--bottom) + 54px)}
+ #bless{top:calc(var(--y) + 42px)}
+ #bless nav{display:none}
+}
+@media(orientation:landscape) and (max-height:585px){
+ #dedication{display:none}
+ header p{font-size:11px}
+ #voice i{width:21px;height:21px}
+ #bar button{padding:0 7px}
+ #bless,body.tracking #bless{left:var(--edge);right:auto;transform:none;width:25vw;min-width:177px;padding:10px 12px;display:block;top:28%;bottom:auto}
+ #bless .mug{display:none}
+ #bless small{font-size:10px}
+ #bless p{font-size:12px;margin-top:7px}
+ #bless nav button{font-size:11px}
+ #bless #mute{top:1px;right:2px}
+}
+@media(min-height:586px) and (max-height:680px) and (orientation:landscape){
+ #bar{height:48px}#dedication{bottom:calc(var(--bottom) + 57px)}
+}
+
+#bless p{text-wrap:balance}
+html,body{height:100%;max-height:100%;-webkit-text-size-adjust:100%}
+body{--voice:#ffe1a6;--hot:#ff8065;--phone:linear-gradient(125deg,#fffae5,#ffdc95 66%,#edb05a)}
+body[data-edition=warm]{--hot:#66eace;--phone:linear-gradient(132deg,#effff4,#9bf1d5 54%,#68d9bd)}
+#speaker:not([controls]){display:none}
+#tools{gap:10px}
+#camera{order:8}
+#sound{order:-1}
+#camera.main{background:#101c30aa;color:#ffdfaa;border:1px solid #fdd69068;box-shadow:0 4px 13px #02061440}
+#camera.main[aria-pressed=true]{background:#142d32;color:#a8ffe8}
+#voice#voice{min-width:154px;gap:9px;color:#342005!important;background:var(--phone);box-shadow:0 2px 24px #fdbc4d35,inset 0 1px #fff8;font-weight:650;letter-spacing:.035em;padding:0 14px 0 7px}
+#voice i{width:30px;height:30px;outline:1px solid #fff;box-shadow:0 0 0 3px #ad6b1a25}
+#voice[aria-current] i{outline:2px solid white}
+#voice #bars{width:22px;height:22px;stroke-width:2.2;color:#593213!important}
+#bars path{transform-box:fill-box;transform-origin:center}
+.talking #bars path{animation:level .62s ease-in-out infinite alternate}
+.talking #bars path:nth-child(2n){animation-delay:-.47s}
+.talking #bars path:nth-child(3n){animation-delay:-.28s}
+@keyframes level{0%{transform:scaleY(.4)}to{transform:scaleY(1.14)}}
+#hotline{pointer-events:auto;position:absolute;left:50%;bottom:calc(var(--bottom) + 71px);transform:translateX(-50%);display:flex;align-items:center;gap:12px;white-space:nowrap;text-shadow:0 2px 7px #000;color:#d9dfec;font-size:13px;letter-spacing:.045em}
+#switch{border-radius:22px;min-height:34px;padding:4px 13px;gap:6px;background:#081427db;color:var(--hot);border-color:#e1b57448;font-size:14px;font-weight:600}
+#switch svg{width:15px;height:15px;stroke-width:2}
+#dedication{display:none}
+#bless{width:min(29vw,410px);min-width:292px;max-width:calc(100% - 22px);border-color:#fbd49769;box-shadow:0 12px 70px #0007,inset 0 1px #fff1}
+#bless small{grid-column:2;letter-spacing:.04em}
+#bless p{font-size:clamp(17px,1.55vw,24px);font-weight:650;text-wrap:pretty;line-height:1.4}
+#bless .mug{grid-row:1/span 3}
+#bless #meaning{grid-column:2;color:#cad9ee;font-size:14px;letter-spacing:.015em;line-height:1.38;text-wrap:pretty}
+#meaning:empty{display:none}
+#bless #mute{right:2px;top:3px;height:34px;width:34px}
+#bless nav{gap:16px;white-space:nowrap}
+#bless nav button{color:#dfe5ef;padding:0 2px;gap:4px;min-height:27px}
+#bless #sequence[aria-pressed=true]{color:#ffdb8c}
+#bless.accent{border-color:#ffbd5fa6}
+#bless.accent p{color:#ffdd94}
+#bless p.hit{animation:hit .36s cubic-bezier(.17,.94,.43,1.15)}
+@keyframes hit{0%{transform:scale(.92);opacity:.5}52%{transform:scale(1.05)}100%{transform:scale(1);opacity:1}}
+#progress{transition:transform .13s linear;height:2px;box-shadow:0 0 12px #fbbb4d}
+#hint{bottom:calc(var(--bottom) + 118px);font-size:13px;line-height:1.5;text-wrap:balance}
+dialog{max-height:85vh;max-height:89dvh;overscroll-behavior:contain}
+dialog[open]{overflow:auto}
+#guide a,#shareBox a,#problem a,#blocked a{color:#ffdd94;text-underline-offset:3px}
+#guide .note{margin:8px 0}
+#guide .listenOptions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0 8px}
+#origin,#language{margin:0;border-radius:16px;color:#ffdf9c;line-height:1;padding:11px 14px;background:#f0b44418;font-size:13px}
+#guide #accessible{gap:6px}
+#accessible button{padding:8px 9px}
+#shareBox{text-align:center}
+#shareBox h2{font-size:21px}
+#shareBox #shutShare{position:absolute;right:14px;top:14px;--round:34px}
+#shareBox div{display:flex;justify-content:center;align-items:center;gap:20px}
+#shareBox img{display:block;background:white;margin:16px auto;border-radius:16px;padding:7px}
+#shareBox #urlBox{display:block;background:#02081a80;border:1px solid #fff2;padding:10px 12px;border-radius:8px;color:#ffdfa1;width:100%;font-size:16px;text-align:center;margin:10px auto 19px;user-select:all;-webkit-user-select:all}
+#problem{z-index:99;border-radius:22px;background-color:#0d162cfa;width:min(383px,95vw);padding:26px 14px 18px}
+#problem #recoverClose{position:absolute;right:0;top:0;font-size:24px;width:44px;height:44px}
+#problem #native audio{display:block;width:100%;height:50px;margin:14px auto}
+#problem a{margin:3px 11px;font-size:14px}
+#blocked{position:absolute;z-index:100;left:0;right:0;bottom:4vh;text-align:center;padding:20px 10px;background:#08112af5;font-size:14px}
+#webgl{z-index:0}
+[data-mode=lite] #webgl{opacity:0}
+[data-mode=full] :is(#snow2d,#printed){display:none}
+#printed,#snow2d{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#printed{z-index:1;display:grid;place-items:center;perspective:1100px}
+#paper{display:flex;flex-direction:column;align-items:center;font-size:min(4.56vh,6.41vw);font-weight:850;transition:filter .3s,opacity .44s;transform:translateY(-.25em)}
+#paper button{height:1.25em;font-weight:850;letter-spacing:-.01em;color:#8cffe0;text-shadow:0 0 .33em #29ffb54d,0 .06em #065344;pointer-events:auto;touch-action:none}
+#paper button:nth-child(odd){color:#ff9975;text-shadow:0 0 .28em #ff3b1a7a,0 .06em #881500}
+#paper button:nth-child(n+11){font-size:.81em;color:#ffdd8c;text-shadow:0 .05em #825609}
+#paper button.current{color:white;text-shadow:0 0 .4em #ffaf35}
+#paper #light{font-size:1.75em;color:#fff4b3;text-shadow:0 0 .18em #ffdc4e,0 0 .5em #ffad2f}
+#paper .snowbase{width:13em;height:1.8em;border-radius:100%;border-bottom:1px solid #ffc96f88;background:radial-gradient(ellipse,#ffbd6155,transparent 72%)}
+#paper.explode button:not(#light),#paper.explode .snowbase{opacity:0;pointer-events:none}
+#paper button:not(#light)::before,#paper button:not(#light)::after{content:"✦";font-size:.44em;color:#ffdb7a;text-shadow:0 0 .4em #ffc21e}
+#paper button:nth-child(n+11)::before,#paper button:nth-child(n+11)::after{visibility:hidden}
+#help{gap:7px}
+@media(max-width:1110px){#bless{min-width:0;width:285px;grid-template-columns:36px 1fr;padding:14px 12px;gap:4px 10px}#bless .mug{width:36px;height:36px}#bless p{font-size:16px}#bless #meaning{font-size:13px}#bless nav{gap:10px}}
+@media(max-width:950px){
+ #bar button{min-width:99px}
+ #voice#voice{min-width:127px;gap:6px;padding:0 10px 0 6px}
+ #voice i{width:28px;height:28px}
+}
+@media(max-width:720px),(max-aspect-ratio:4/5){
+ :root{--y:clamp(9px,2.5vh,23px);--edge:4.7vw;--bottom:clamp(10px,2.4vh,25px)}
+ #help{left:calc(var(--edge) + 49px)}
+ #tools{gap:9px}
+ #share{margin-left:49px}
+ #full{display:none}
+ #tools #camera{padding:0 15px}
+ #voice#voice{min-width:0;padding:0 13px 0 6px;gap:7px;color:#281905!important;height:45px;font-size:14px}
+ #voice #bars{width:17px}
+ #bar{height:59px;padding:6px;gap:4px;max-width:96vw;box-shadow:0 8px 35px #0005}
+ #bar button{min-width:0;padding:0 2.45vw;gap:5px;font-size:13px}
+ #bar b:nth-of-type(2){display:none}
+ #hotline{bottom:calc(var(--bottom) + 68px);font-size:12px;letter-spacing:.025em;gap:11px}
+ #switch{font-size:13px;min-height:33px;padding:5px 11px}
+ #zoom{display:none}
+ body.talking #hotline{display:flex}
+ #bless,body.tracking #bless{padding:10px 29px 6px 12px;width:min(94vw,444px);max-width:none;grid-template-columns:39px 1fr;gap:2px 9px;border-radius:19px;left:50%;right:auto;transform:translateX(-50%)}
+ #bless .mug{height:39px;width:39px}
+ #bless p{font-size:16px;line-height:1.28;letter-spacing:.006em}
+ #bless #meaning{font-size:12px;line-height:1.35;letter-spacing:.02em}
+ #bless small{padding-right:0;font-size:11px}
+ #bless nav{margin-top:0;gap:17px;display:flex}
+ #bless nav button{font-size:12px;min-height:28px;padding:0}
+ #bless nav button svg{width:13px;height:13px}
+ #bless #mute{width:33px;height:33px;right:0;top:0}
+ body.tracking #bless{bottom:calc(var(--bottom) + 65px);top:auto}
+ body.tracking.talking #hotline{visibility:hidden}
+ #guide,#shareBox{padding:24px 22px}
+ #guide dl{column-gap:16px}
+ #guide .intro{padding-right:6px}
+ #sensor{width:min(37vw,185px)}
+ #paper{font-size:min(4.35vh,6.02vw)}
+}
+@media(max-width:374px){
+ #bar button{font-size:12px;padding:0 1.75vw;gap:4px}
+ #voice#voice{font-size:13px;padding-right:10px;gap:5px}
+ #tools{--round:36px;gap:7px}
+ #help{left:calc(var(--edge) + 43px);height:36px;width:36px}
+ #share{margin-left:43px}
+ #bar button svg{width:16px}
+ #voice i{height:25px;width:25px}
+ #hotline{font-size:11.5px}
+ #camera{font-size:12px}
+ #bless nav{gap:13px}
+}
+@media(max-width:344px){#voice #bars{display:none}#bar button{padding:0 1.5vw}#bless p{font-size:14px}}
+@media(max-height:708px) and (orientation:portrait){
+ :root{--y:9px;--bottom:9px}
+ #bless{top:calc(var(--y) + 43px);padding:8px 26px 4px 11px}
+ #bless #meaning{font-size:11px}#bless p{font-size:15px}
+ #bless nav button{min-height:24px}
+ #bar{height:53px}
+ #voice#voice{height:41px}
+ #hotline{bottom:calc(var(--bottom) + 59px)}
+ #switch{min-height:30px}
+}
+@media(max-height:610px) and (orientation:portrait){#bless #meaning{display:none}#bless nav{display:flex}#bless{padding-top:7px;top:calc(var(--y) + 40px)}}
+@media(max-height:585px) and (orientation:landscape){
+ #bless,body.tracking #bless{left:var(--edge);right:auto;transform:none;width:24vw;min-width:150px;padding:10px 12px;display:block;top:26%;bottom:auto}
+ #bless small{display:block;letter-spacing:0;padding:0 9px 0 0}
+ #bless p{font-size:14px;line-height:1.4}#bless #meaning{font-size:12px}
+ #bless nav{flex-wrap:wrap;gap:6px}#bless nav button{font-size:11px}
+ #bless #mute{right:-3px;top:-3px}
+ #hotline{left:var(--edge);bottom:var(--bottom);transform:none;display:block;font-size:10px}
+ #hotline span#disclaimer{display:none}
+ #help{display:none}
+ #bar{height:45px;padding:4px 5px}#bar button{font-size:12px;padding:0 7px}
+ #voice#voice{font-size:12px;min-width:0;height:35px}
+ #voice i{height:24px;width:24px}#voice #bars{display:none}
+ #share{margin-left:0}#tools{gap:7px}#full{display:flex}
+ #zoom{display:flex}
+ #camera{font-size:12px}
+}
+@media(orientation:landscape) and (max-width:690px) and (max-height:585px){
+ #zoom,#full{display:none}#controls #bar button span{letter-spacing:0}
+ #hotline{bottom:var(--bottom)}#paper{font-size:4.1vh}
+}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{transition-duration:0s!important;animation:none!important}}
+#specials button{border-radius:15px;font-size:13px;padding:8px 14px;background:#ecfff80e;color:#a8efde;border:1px solid #91fbe122}
+/* Keep the off-edge landscape out of layout. Otherwise mobile Chromium fits the
+   viewport to 127% of the screen and moves the entire voice dock below the fold. */
+#land{position:fixed}
+html,body{position:fixed;inset:0;overflow:hidden;width:100vw;height:100%}
+#controls{width:auto;height:auto;max-width:100vw;max-height:100%}
+#shareBox div{gap:13px;flex-wrap:wrap;font-size:14px}
+#shareBox #systemShare{font-size:14px;color:#ffdda4}
+#shareBox #copy{padding:0 17px}
+@media (orientation:portrait) and (max-width:720px) and (min-height:740px) and (max-aspect-ratio:51/100) {
+ #dedication{display:block;bottom:calc(var(--bottom) + 117px);font-size:clamp(11.5px,3.15vw,14px);letter-spacing:.105em;color:#eadabb}
+ #dedication:before,#dedication:after{margin:0 8px}
+}
+
+</style><link rel="preload" as="script" href="a/scene-c498d87252.js"></head>
+<body data-edition="spicy" data-mode="lite">
+<img id="land" alt="" src="a/night-7bc9cb63fa.jpg"><div id="haze"></div>
+<canvas id="snow2d" aria-hidden="true"></canvas>
+<div id="printed"><div id="paper">
+<button id="light" aria-label="散开星尘">★</button>
+<button data-n="0" aria-label="听第 1 句">《在》</button>
+<button data-n="1" aria-label="听第 2 句">《收到》</button>
+<button data-n="2" aria-label="听第 3 句">《没问题》</button>
+<button data-n="3" aria-label="听第 4 句">《好的领导》</button>
+<button data-n="4" aria-label="听第 5 句">《正在完善马上》</button>
+<button data-n="5" aria-label="听第 6 句">《不辛苦应该做的》</button>
+<button data-n="6" aria-label="听第 7 句">《领导这个马上就好》</button>
+<button data-n="7" aria-label="听第 8 句">《这个您就放心交给我吧》</button>
+<button data-n="8" aria-label="听第 9 句">《还有哪里需要调整的吗领导》</button>
+<button data-n="9" aria-label="听第 10 句">《好的》</button>
+<button data-n="10" aria-label="听第 11 句">《好的》</button>
+<button data-n="11" aria-label="听第 12 句">《好的》</button>
+<div class="snowbase"></div>
+</div></div>
+<canvas id="webgl" aria-label="十二句打工人语录组成的三维圣诞树。点文字听粤语，点星星散开粒子。"></canvas>
+<div id="controls">
+<header><h1>Merry Christmas</h1><p>打工人圣诞树</p><aside>点一句客气话，听一句打工人心声</aside></header>
+<div id="tools">
+<button id="share" class="round glass" title="分享圣诞树" aria-label="分享圣诞树"><svg viewBox="0 0 24 24"><path d="M12 15V2m0 0L7.5 6.5M12 2l4.5 4.5M7 10H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-2"/></svg></button>
+<button id="camera" class="main" aria-pressed="false" title="开启本地摄像头识别手势"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="13" height="14" rx="3"/><path d="m15 10 6-4q1-.5 1 .7v10.6q0 1.2-1 .7l-6-4z"/></svg><span>开启手势</span></button>
+<button id="sound" class="round glass" title="播放背景音乐" aria-label="播放背景音乐" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M8 17V6l12-3v12M8 10l12-3"/><ellipse cx="5" cy="17.8" rx="3.1" ry="2.6" transform="rotate(-13 5 18)"/><ellipse cx="17" cy="15.8" rx="3.1" ry="2.6" transform="rotate(-13 17 16)"/><path class="slash" d="M3 3l18 18" stroke="#11192b" stroke-width="4"/><path class="slash" d="M3 3l18 18"/></svg></button>
+<button id="full" class="round glass" title="全屏展示" aria-label="全屏展示"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+</div>
+<button id="help" aria-label="操作指南" title="操作指南与语音包"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.4q-1 .6-1 1.8m0 3h.01"/></svg><span>操作指南</span></button>
+<div id="hotline"><button id="switch" class="glass" title="切换发癫版和祝福版"><svg viewBox="0 0 24 24"><path d="M3 7h17l-4-4m5 14H4l4 4"/></svg><span>发癫版</span></button><span id="disclaimer">林雪 AI 合成 · 含粗口</span></div>
+<p id="dedication">点树上的字，听打工人的心声</p>
+<div id="bar" class="glass">
+<button id="rotate" aria-pressed="true" title="切换自动旋转"><svg viewBox="0 0 24 24"><path d="M8 5.6C4.5 6.5 2 8.7 2 12c0 4 4.5 6.9 10 6.9s10-2.9 10-6.9c0-3.4-3.5-6.1-8.3-6.7M16 2l-3 3.3 3.3 3"/><path d="M12 10v4"/></svg><span>自动旋转</span></button>
+<b></b>
+<button id="split" aria-pressed="false" title="散开或聚合粒子"><svg viewBox="0 0 24 24"><path d="M11 4c.9 6.1 2.7 8.1 8 9-5.3.9-7.1 2.9-8 9-1-6.1-2.9-8.1-8-9 5.1-.9 7-2.9 8-9ZM19 2v5m-2.5-2.5h5M4 3v3M2.5 4.5h3"/></svg><span>粒子散开</span></button>
+<b></b>
+<button id="voice" title="点我开声，听 AI 合成粤语"><i><img id="actor" alt="" src="a/sleigh-7e4afb3c74.jpg"></i><span id="voiceName">点我开声</span><svg id="bars" viewBox="0 0 24 24"><path d="M3 10v4"/><path d="M7.5 6v12"/><path d="M12 3v18"/><path d="M16.5 7v10"/><path d="M21 10v4"/></svg></button>
+</div>
+<div id="zoom">
+<div class="glass"><button id="out" aria-label="缩小" title="缩小"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><b></b><button id="in" aria-label="放大" title="放大"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button></div>
+<button class="glass" id="reset" aria-label="还原视角" title="还原视角"><svg viewBox="0 0 24 24"><path d="M3.5 10a8.5 8.5 0 1 1 1.8 7M3.5 4.5V10h5.3"/></svg></button>
+</div>
+<div id="sensor" class="glass" hidden>
+<div id="vision"><video muted autoplay playsinline></video><canvas></canvas></div>
+<button id="camOff" aria-label="关闭摄像头"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button><strong id="status">等待相机授权</strong>
+<p>单手移动旋转 · 双手开合缩放<br>张掌散开 · 握拳聚合</p>
+</div>
+<div id="bless" class="glass" aria-live="polite" hidden><div class="mug"><img src="a/call-9970af1796.jpg" alt=""></div><button id="mute" aria-label="停止语音"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button><small></small><p></p><div id="meaning"></div>
+<nav><button id="again"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8 8 0 1 1 .5 6"/></svg>重播</button><button id="sequence" aria-pressed="false" title="从当前台词连播到结尾"><svg viewBox="0 0 24 24"><path d="M2 6h18M2 12h8M2 18h8m5-5 6 3.5L15 20Z"/></svg><span>连播</span></button><button id="skip">下一句<svg viewBox="0 0 24 24"><path d="M6 5l10 7-10 7zM19 5v14"/></svg></button></nav><span id="progress"></span></div>
+<div role="status" id="hint"></div>
+</div>
+<dialog id="guide">
+<button class="round" id="close" aria-label="关闭操作指南"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+<h2>打工人圣诞树</h2>
+<p class="intro">点树上的字听粤语，点「发癫版」可换到不含粗口的「祝福版」。声音由 AI 合成。</p>
+<dl><dt>旋转</dt><dd>单手左右移动，或直接拖动圣诞树。</dd><dt>缩放</dt><dd>双手拉开或靠近，也可双指缩放或滚动鼠标滚轮。</dd><dt>星尘</dt><dd>单手摊掌散开，握拳聚合。也可以点树顶星星或按空格键。</dd><dt>开声</dt><dd>点底部金色按钮、雪橇或礼盒播放。点「连播」听到结尾，按 V 听下一句。</dd><dt>纯享</dt><dd>按 H 隐藏控件，轻点画面恢复。按 R 还原视角。</dd></dl>
+<p>首次开启手势才加载识别组件。图像仅在本机处理，关闭手势即停止取景。</p>
+<details><summary>十二句打工人语录</summary><div id="accessible"></div></details>
+<div id="specials" class="listenOptions"><button id="giftClip">礼盒 · 加价换购</button><button id="wishClip">树顶 · 许愿</button></div><div class="listenOptions"><button id="origin">▶　从头连播</button><button id="language" aria-pressed="true">普通话释义 · 开</button></div>
+<p class="note">发癫版为原创粤语段子，含粗口。人物与音色为影像创作及 AI 合成，非本人新录制。灵感来自<a href="https://www.bilibili.com/video/BV17h4y1h7sN/" target="_blank" rel="noopener noreferrer">导航语音包</a>及<a href="https://www.bilibili.com/video/BV1qu411q7j8/?t=22" target="_blank" rel="noopener noreferrer">便利店桥段</a>。</p>
+<p class="note">没听到声音？请检查媒体音量，或在 Safari、Chrome 中打开。也可<a id="watch" href="https://xiaoheikejiliu.github.io/santa-hotline/show.mp4" target="_blank" rel="noopener">播放有声视频</a>。</p>
+<div id="custom"><button id="add">导入本地语音</button><button id="stock" hidden>恢复默认</button><output>每版含开场和 12 句回应</output><input type="file" id="files" accept="audio/*" multiple hidden></div>
+<p>可选择一条或多条有权使用的录音。导入仅在本次打开期间生效，文件不会上传。</p>
+</dialog>
+<dialog id="shareBox">
+<button class="round glass" id="shutShare" aria-label="关闭分享"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+<h2>把圣诞树送给朋友</h2>
+<img id="shareQR" alt="手机扫码打开网页" width="178" height="178" src="data:image/png;base64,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">
+<p id="shareNote">手机相机扫码，或复制链接给朋友。</p>
+<input id="urlBox" readonly aria-label="分享链接">
+<div><button id="systemShare" hidden>系统分享</button><button id="copy" class="main">复制链接</button><a href="https://xiaoheikejiliu.github.io/santa-hotline/show.mp4" target="_blank" rel="noopener">看有声视频</a></div>
+</dialog>
+<div class="glass" id="problem" hidden><strong>点击播放，或直接打开音频</strong><button id="recoverClose" aria-label="关闭播放器">×</button><div id="native"></div><a id="fileLink" target="_blank" rel="noopener">打开语音文件</a><a href="https://xiaoheikejiliu.github.io/santa-hotline/show.mp4" target="_blank" rel="noopener">看有声视频</a></div>
+<div id="soundHolder"><audio id="speaker" playsinline webkit-playsinline preload="none"></audio></div>
+<noscript><div id="blocked"><a href="https://xiaoheikejiliu.github.io/santa-hotline/">请用 Safari 或 Chrome 打开互动版</a> · <a href="https://xiaoheikejiliu.github.io/santa-hotline/show.mp4">播放有声 MP4</a></div></noscript>
+<script>window.holiday={"home":"https://xiaoheikejiliu.github.io/santa-hotline/","qr":{"spicy":"data:image/png;base64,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","warm":"data:image/png;base64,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"},"packs":{"spicy":[{"cues":[[0,"前面五十米，请准备转……","导航正在为你规划路线"],[2.96,"喂喂喂！转工呀！","叫你换工作啊！",1],[4.55,"你转弯做乜撚嘢呀？","你拐什么弯啊？"]],"title":"五十米后转工","src":"a/f00-08ac8fca6e.mp3"},{"cues":[[0,"喺喺喺！廿四个钟都喺度。","在在在！二十四小时都在。"],[2.47,"你系土地公呀？","你是土地公吗？"],[3.91,"土地公都有人烧钱畀佢呀！","人家土地公好歹还有人给钱！",1]],"title":"土地公值班","src":"a/f01-8136c3cf83.mp3"},{"cues":[[0,"收到，收到，收到……","收到收到，净会说收到。"],[1.57,"收到你老味呀！","收个屁啊！",1],[3.54,"我个户口静撚过平安夜呀！","我的银行账户比平安夜还安静！",1]],"title":"平安夜余额","src":"a/f02-15b4becaff.mp3"},{"cues":[[0,"你仲衰撚过部影印机。","你还不如台复印机。"],[2.31,"佢唔想做，起码识得话卡纸呀！","它不想干活，好歹还会说卡纸啊！",1]],"title":"卡纸大法","src":"a/f03-052ba7ddbf.mp3"},{"cues":[[0,"讲英文呀！","说英语啊！",1],[0.97,"老细叫你加班，你同佢讲乜嘢呀？","老板叫你加班，你该怎么回答？"],[3.29,"拜拜呀！","Bye bye！",1]],"title":"讲英文呀","src":"a/f04-17473903d0.mp3"},{"cues":[[0,"马上，马上，马上！","就知道催催催！"],[2.12,"只马都辞撚咗职喇！","马都辞职了！",1],[4.18,"佢而家喺我度扮紧鹿呀！","它现在跑来我这儿扮驯鹿了！",1]],"title":"马的辞职信","src":"a/f05-d5ec390286.mp3"},{"cues":[[0,"我只鹿返一日工，","我的驯鹿上一天班，"],[1.73,"放三百六十四日假。","休三百六十四天。"],[4.12,"你仲唔撚去考个鹿牌？","你还不赶紧去考个驯鹿证？",1]],"title":"考个鹿牌","src":"a/f06-fb053b0b6e.mp3"},{"cues":[[0,"仲要三个钟头。","还要三个小时。"],[1.4,"点撚解呀？","为什么啊？"],[2.53,"改咗十八版，佢话第一版好。","改了十八版，他说第一版好。"],[5.66,"第一版呀！屌你老味呀！","第一版啊！我可去你的吧！",1]],"title":"十八版轮回","src":"a/f07-8e68bc4b76.mp3"},{"cues":[[0,"圣诞老人孭礼物，你就孭镬。","圣诞老人背礼物，你来背锅。"],[2.87,"屌！你只镬仲撚重过我架车呀！","靠！你的锅比我的雪橇还重！",1]],"title":"年度背镬侠","src":"a/f08-f8c9ed8e45.mp3"},{"cues":[[0,"调高我份人工！","把我的工资调高！"],[1.73,"调低你把死人声！","把你那破嗓门调低！",1],[3.38,"最好将你调撚去北极呀！","最好把你调去北极！"],[6.02,"等阵先。唔撚得喎。","等会儿，那可不行。"],[7.47,"我住嗰度㗎喎！","我家就在那儿！",1]],"title":"北极调职令","src":"a/f09-cbfff11906.mp3"},{"cues":[[0,"好！散会！","好，散会！"],[0.9,"边撚个再讲多句，","谁再多说一句，"],[2.2,"圣诞节就返嚟开工！","圣诞节就回来上班！",1]],"title":"最后一次散会","src":"a/f10-9543334282.mp3"},{"cues":[[0,"（电话响）","老板来电"],[0.86,"你老细打嚟呀？","你老板打来的？"],[2.05,"畀我听！","把电话给我！"],[3.08,"等我屌撚到佢飞起呀！","看我怎么把他骂上天！",1]],"title":"等我接","src":"a/f11-2d62a692a4.mp3"},{"cues":[[0,"喂！边撚个呀？","喂，谁啊！",1],[1.84,"啊？老细？","啊？老板？"],[3.04,"系，系。好嘅，好嘅。","是，是。好的，好的。"],[5.12,"即刻返嚟。","我马上回来。"],[6.61,"屌！","靠！",1]],"title":"好的老板","src":"a/f12-1c794b151e.mp3"},{"cues":[[0,"圣诞优惠！","圣诞限时促销"],[1.4,"加多五蚊，换个老细。","加五块，换个老板。"],[3.35,"屌！畀多十蚊你，","靠，我再给你十块，"],[5.17,"唔撚要老细！","老板我不要了！",1]],"title":"加五蚊换购","src":"a/f13-4b37668251.mp3"},{"cues":[[0,"圣诞老人问你有乜愿望呀？","圣诞老人问你有什么愿望？"],[2.91,"准时收工？","准点下班？"],[4.58,"屌！我系圣诞老人，","靠，我是圣诞老人，"],[6.55,"唔系神仙呀！","又不是神仙啊！",1]],"title":"准时收工的愿望","src":"a/f14-f16f36819f.mp3"}],"warm":[{"cues":[[0,"你嘅目的地系屋企。圣诞快乐，收工喇！","你的目的地是家。圣诞快乐，下班啦！"]],"title":"祝福","src":"a/w00-99c5e9616a.mp3"},{"cues":[[0,"喂，仲喺度呀？你张凳都要放假㗎！","还在这儿？你的椅子都要放假了！"]],"title":"祝福","src":"a/w01-bec742549f.mp3"},{"cues":[[0,"收到，收到！份年终奖，你收到未呀？","年终奖你收到了吗？"]],"title":"祝福","src":"a/w02-c23940a897.mp3"},{"cues":[[0,"冇问题！准时收工，绝对冇问题！","准时下班，绝对没问题！"]],"title":"祝福","src":"a/w03-966d17a631.mp3"},{"cues":[[0,"好呀，老细！你放假，我都要放假㗎！","老板，你放假，我也要放假！"]],"title":"祝福","src":"a/w04-4c4dfcb165.mp3"},{"cues":[[0,"马上？我两只鹿都快过你只马呀！","我的两只鹿都比你的马快！"]],"title":"祝福","src":"a/w05-d3ffea99df.mp3"},{"cues":[[0,"边个话唔辛苦呀？你今年真系辛苦晒。","谁说不辛苦？这一年你辛苦啦。"]],"title":"祝福","src":"a/w06-29129443f2.mp3"},{"cues":[[0,"仲要三个钟头。点解呀？又要改稿啰！","为什么还要三小时？又要改稿啦！"]],"title":"祝福","src":"a/w07-e79f938d7c.mp3"},{"cues":[[0,"放心交畀我啦！今晚我帮你送礼物。","交给我，今晚我替你送礼物。"]],"title":"祝福","src":"a/w08-cd4f15ac2a.mp3"},{"cues":[[0,"仲有一样嘢要调整。调高你份人工呀！","还有一件事，给你涨工资！"]],"title":"祝福","src":"a/w09-473a9d5aa2.mp3"},{"cues":[[0,"好！熄电脑！","关电脑！"]],"title":"祝福","src":"a/w10-5e18136e0c.mp3"},{"cues":[[0,"好！收埋部电话！","把电话收起来！"]],"title":"祝福","src":"a/w11-2cf0dafa09.mp3"},{"cues":[[0,"好！而家即刻返屋企。圣诞快乐！","现在就回家。圣诞快乐！"]],"title":"祝福","src":"a/w12-418aa32cd8.mp3"}]},"SceneDelivery":"a/scene-c498d87252.js","HandDelivery":"a/track-e030d1aabb.js"};
+window.XmasAudio=(()=>{let w=!1;const R=60/78/3,x={d:62,e:64,f:66,g:67,a:69,b:71,C:72,D:74,E:76},B={G:[43,50,55,59,62],F:[42,45,54,57,62],E:[40,47,55,59,64],B:[47,42,54,59,62],C:[48,43,55,60,64],b:[47,50,55,59,62],A:[45,52,55,60,64],D:[38,45,54,57,62],d:[38,45,55,59,62]},k="GFEBCbADGFEBCdDGEBCGAECDGFECbADG",E=["b-ag-d","a-fd--","g-ab-e","f---de","g-ge-g","b-ag-d","e-ga-b","a---fa","b-ag-d","a--f-a","b-CD-b","a-f--d","eg-C-b","b-ag-e","f-ed-f","g----d","E-Db-g","D--b-a","C-ba-e","b--g--","a-bC-a","b-ag-b","C-DE-g","a---fa","b-ag-d","a--f-a","b-CD-E","C---DC","b-Dg-b","a-Ce-g","f-ga-f","g-----"].join("");let e,o,h,m,p,T,s,g,C=0,D=!1;function y(){const t=window.AudioContext||window.webkitAudioContext;if(!t)return!1;e=new t,o=e.createGain(),o.gain.value=0,o.connect(e.destination);function a(c){if(!e.createStereoPanner)return o;const n=e.createStereoPanner();return n.pan.value=c,n.connect(o),n}h=a(-.42),m=a(.42);const r=e.createConvolver(),i=e.createGain(),f=e.createBuffer(2,Math.floor(e.sampleRate*.87),e.sampleRate);for(let c=0;c<2;c++){const n=f.getChannelData(c);let l=0;for(let d=Math.ceil(e.sampleRate*.022);d<n.length;d++)l=l*.82+(Math.random()-.5)*.18,n[d]=l*Math.pow(1-d/n.length,3.7)}r.buffer=f,i.gain.value=.19,r.connect(i),i.connect(o),p=e.createGain(),p.connect(o),p.connect(r),T=e.createBuffer(1,Math.ceil(e.sampleRate*.18),e.sampleRate);const u=T.getChannelData(0);for(let c=0;c<u.length;c++){const n=c/e.sampleRate;let l=(Math.random()-.5)*.32;for(const d of[3659,4260,5302,6581,7760])l+=Math.sin(6.283185*d*n)*.11;u[c]=l*(1-Math.exp(-600*n))*Math.exp(-26*n)}return!0}function b(t,a,r,i,f,u="sine",c=1){const n=e.createOscillator(),l=e.createGain();n.type=u,n.frequency.value=440*2**((t-69)/12)*c,l.gain.setValueAtTime(0,a),l.gain.linearRampToValueAtTime(r,a+(u==="triangle"?.016:.005)),l.gain.exponentialRampToValueAtTime(r*.001,a+i),n.connect(l),l.connect(f),n.start(a),n.stop(a+i+.01)}function A(t,a,r){b(t,a,r,1.55,p),b(t,a,r*.23,.82,m,"sine",2.002),b(t,a,r*.088,.24,h,"sine",4.079)}function S(t,a){const r=Math.floor(t/6),i=t%6,f=B[k[r]],u=x[E[t]];if(u&&A(u,a,[.122,.079,.091,.11,.078,.088][i]),i%3===0)b(f[i/3],a,i?.077:.1,1.23,o,"triangle");else{const c=r%2?[0,3,4,0,3,2]:[0,2,3,0,4,3];b(f[c[i]],a+.009,.046,1.04,i%2?h:m,"triangle")}if(i%3===0||i===5&&r%2){const c=e.createBufferSource(),n=e.createGain();n.gain.value=i===3?.034:.019,c.buffer=T,c.playbackRate.value=.96+.08*Math.random(),c.connect(n),n.connect(i?m:h),c.start(a)}}function G(){const t=e.currentTime;for(g<t&&(g=t+.015);g<=t+.16;)S(C,g),C=(C+1)%E.length,g+=R}function M(){if(s||document.hidden)return;e.resume().catch(()=>{});const t=e.currentTime;o.gain.cancelScheduledValues(t),o.gain.setTargetAtTime(w?.25:.85,t,.025),g=t+.035,G(),s=setInterval(G,55)}function v(){if(!s)return;clearInterval(s),s=null;const t=e.currentTime;o.gain.cancelScheduledValues(t),o.gain.setTargetAtTime(0,t,.027),setTimeout(()=>{s||e.suspend().catch(()=>{})},2350)}return document.addEventListener("visibilitychange",()=>{D&&(document.hidden?v():M())}),{duck(t){w=t,!(!s||!e||!o)&&(o.gain.cancelScheduledValues(e.currentTime),o.gain.setTargetAtTime(t?.25:.85,e.currentTime,t?.046:.18))},start(){return!e&&!y()?!1:(D=!0,M(),!0)},stop(){D=!1,v(),C=0},chime(t=0){s&&A([67,69,71,74,76,79,76,74,71,74,76,79][Math.abs(t|0)%12],e.currentTime+.01,.104)},celebrate(){if(!s)return;const t=e.currentTime+.01;[67,71,74,79,83,86,91].forEach((a,r)=>A(a,t+r*.092,.125-r*.008))}}})();
+(()=>{function xe(){let e=m=>document.getElementById(m),t=e("paper"),r=e("snow2d"),a=r.getContext("2d"),d=matchMedia("(prefers-reduced-motion:reduce)").matches,i=0,o=0,c=0,u=1,w=0,T=0,s=0,p=0,F=!1,S=-1,H=(m,h,C)=>Math.min(C,Math.max(h,m)),b=Array.from({length:840},(m,h)=>{let C=Math.random(),R=Math.sqrt(Math.random())*.52;return{x:Math.random(),y:Math.random(),r:R,a:h%4*Math.PI/2+7*R+.39*C,s:.35+C*1.8,shade:["#ffa887","#7effe5","#ffd360","#d0fbff"][h%4]}}),I=()=>{let m=Math.min(2,devicePixelRatio);r.width=Math.round(innerWidth*m),r.height=Math.round(innerHeight*m),a?.setTransform(m,0,0,m,0,0)},x={moving:!d,spread:!1,get snapshot(){return{zoom:u,angle:o,pitch:c}},rotate(m,h=0){o+=m,c=H(c+h,-.32,.32)},zoom(m){return u=H(u*m,.52,2.15)},reset(){o=c=0,u=1,x.spread=!1},pulse(){w=1},face(){o=Math.round(o/Math.PI)*Math.PI},focus(m){S=m,t.querySelectorAll("[data-n]").forEach((h,C)=>h.classList.toggle("current",m===C))},hit(){return""},dispose(){F=!0,cancelAnimationFrame(p),removeEventListener("resize",I)}};function L(m){if(F||(p=requestAnimationFrame(L),s&&m-s<29))return;let h=s?Math.min((m-s)/1e3,.08):0;s=m,w*=Math.exp(-7*h),i+=h,x.moving&&S<0&&(o+=h*.31);let C=o-Math.PI*Math.round(o/Math.PI),R=x.moving?C*(.17+.83*Math.pow(Math.abs(C)/1.571,6)):C;if(t.style.transform="translateY(-.26em) scale("+u*(1+.04*w)+") rotateX("+c+"rad) rotateY("+R+"rad)",t.classList.toggle("explode",x.spread),T=H(T+(x.spread?1:-1)*h*(d?8:1.65),0,1),!a)return;let U=a,O=innerWidth,q=innerHeight,k=Math.min(O,q)*1.15*u;U.clearRect(0,0,O,q);for(let A=0;A<b.length;A++){let E=b[A],j=A<130;if(!j&&T<.005)break;let G,te;if(j)G=E.x*O+11*Math.sin(E.a+i*.4),te=(E.y*q+i*8*E.s)%q;else{let Pe=E.a+o+.47*i+2.2*T;G=O/2+k*((E.x-.5)*E.y*.75*(1-T)+Math.cos(Pe)*E.r*T),te=q/2+k*((E.y-.5)*.86*(1-T)+Math.sin(Pe)*E.r*.54*T)}U.globalAlpha=(.29+.28*Math.pow(Math.sin(i+E.a),2))*(j?1:T),U.fillStyle=j?"#e9f7ff":E.shade,U.fillRect(G,te,E.s,E.s)}}return I(),addEventListener("resize",I),L(0),x}var ct=[[0,1,2,3,4],[0,5,6,7,8],[5,9,10,11,12],[9,13,14,15,16],[13,17,18,19,20],[17,0]],Xe=(e,t,r)=>Math.min(r,Math.max(t,e)),Fe=e=>[0,5,9,13,17].reduce((t,r)=>({x:t.x+e[r].x*.2,y:t.y+e[r].y*.2}),{x:0,y:0}),Ue=(e,t,r)=>Math.hypot(e.x-t.x,(e.y-t.y)*r);function lt(e,t){let r=(o,c)=>Ue(e[o],e[c],t),a=0,d=0,i=!1;for(let o of[5,9,13,17]){let c=r(o,o+1)+r(o+1,o+2)+r(o+2,o+3),u=r(o,o+3)/Math.max(.001,c),w=r(0,o+3)/Math.max(.001,r(0,o+1));u>.84&&w>1.14?(a++,o===5&&(i=!0)):(u<.72||w<1.04)&&d++}return{pose:a===4?1:d>=3&&!i&&a===0?-1:0,point:i&&a===1&&d>=2}}function dt(e,t,r,a){e.clearRect(0,0,r,a);let d=Math.min(r,a)/360;e.lineCap="round",e.lineJoin="round",e.lineWidth=2.45*d,e.strokeStyle="#ffce73",e.fillStyle="#fffbce";for(let i of t){e.beginPath();for(let o of ct)o.forEach((c,u)=>{let w=i[c];u?e.lineTo(w.x*r,w.y*a):e.moveTo(w.x*r,w.y*a)});e.stroke(),e.beginPath(),i.forEach(({x:o,y:c},u)=>{let w=(u%4===0?5.6:3.3)*d;e.moveTo(o*r+w,c*a),e.arc(o*r,c*a,w,0,Math.PI*2)}),e.fill()}}function qe({video:e,overlay:t,onRotate:r,onZoom:a,onSpread:d,onStatus:i}){let o=t.getContext("2d"),c=0,u=0,w=0,T=0,s=0,p=0,F=0,S=0,H=0,b=-1e5,I=-1e5;return(x,L)=>{let m=e.videoWidth||640,h=e.videoHeight||480,C=h/m;(t.width!==m||t.height!==h)&&(t.width=m,t.height=h),dt(o,x,m,h);let R=L-H;H=L;let U=1-Math.exp(-Math.min(180,R)/58);if((!x.length||R>760)&&(c=p=0),L-I>800&&(S=0),!x.length){L-I>270&&i("\u8BF7\u4E3E\u624B\u5165\u955C");return}I=L;let O=Fe(x[0]);if(x.length>1){b=L,p=S=0;let G=Math.max(.115,Ue(O,Fe(x[1]),C));(c!==2||Math.abs(G-s)>.23)&&(T=s=G),s+=(G-s)*U;let te=s/T;Math.abs(te-1)>.014&&(a(Xe(te,.83,1.2)),T=s),c=2,i("\u53CC\u624B\u7F29\u653E");return}if(L-b<340){c=0;return}let{pose:q,point:k}=lt(x[0],C),A=k?x[0][8].x:O.x,E=k?3:1;(c!==E||Math.abs(A-u)>.195)&&(w=u=A),c=E,u+=(A-u)*U;let j=w-u;Math.abs(j)>.005&&(r(Xe(j*7.45,-.54,.54)),w=u),q!==p&&(p=q,F=L),!p&&L-F>340&&(S=0),p&&p!==S&&L-F>=155&&(S=p,d(p===1)),i(S&&S===p?p===1?"\u5F20\u638C\u6563\u5F00":"\u63E1\u62F3\u805A\u5408":"\u5DE6\u53F3\u79FB\u52A8\u65CB\u8F6C")}}var Ee,ze,me,Be,Oe=(...e)=>URL.createObjectURL(new Blob(e,{type:"application/javascript"})),ut={NotAllowedError:"\u672A\u83B7\u76F8\u673A\u6743\u9650\uFF0C\u8BF7\u5141\u8BB8\u540E\u91CD\u8BD5",NotFoundError:"\u672A\u68C0\u6D4B\u5230\u6444\u50CF\u5934",NotReadableError:"\u76F8\u673A\u65E0\u6CD5\u542F\u52A8\uFF0C\u8BF7\u68C0\u67E5\u662F\u5426\u88AB\u5360\u7528",SecurityError:"\u8BF7\u5728 Safari \u6216 Chrome \u6253\u5F00 HTTPS \u94FE\u63A5",OverconstrainedError:"\u6444\u50CF\u5934\u4E0D\u652F\u6301\u5F53\u524D\u6A21\u5F0F"},N=()=>new DOMException("\u76F8\u673A\u5DF2\u5173\u95ED","AbortError");async function ft(){let e=document.createElement("script"),t=Oe(Ee);try{return await new Promise((r,a)=>{e.onload=r,e.onerror=a,e.src=t,document.body.append(e)}),await Be(me)}finally{e.remove(),URL.revokeObjectURL(t)}}async function mt(e){if(window.Worker&&window.OffscreenCanvas&&window.createImageBitmap){let r=Oe(Ee,`
+`,ze);try{let a=e.worker=new Worker(r);await new Promise((d,i)=>{let o=setTimeout(()=>i(new Error("\u521D\u59CB\u5316\u8D85\u65F6")),15e3);e.cancel=()=>{clearTimeout(o),i(N())},a.onerror=c=>{clearTimeout(o),i(new Error(c.message))},a.onmessage=({data:c})=>{clearTimeout(o),c.ready?d():i(new Error(c.error))},a.postMessage(me)}),e.cancel=null;return}catch(a){if(e.cancel=null,e.worker?.terminate(),e.worker=null,e.closed)throw N();console.debug("Using on-page hand tracker.",a.message)}finally{URL.revokeObjectURL(r)}}let t=await ft();if(e.closed)throw t.close(),N();e.model=t}function We({video:e,overlay:t,onRotate:r,onZoom:a,onSpread:d,onStatus:i,onEnd:o}){let c=null;function u(){let s=c;s&&(c=null,s.closed=!0,cancelAnimationFrame(s.frame),s.cancel?.(),s.worker?.terminate(),s.stream?.getTracks().forEach(p=>p.stop()),e.pause(),e.srcObject=null,e.load(),t.getContext("2d").clearRect(0,0,t.width,t.height),s.model?.close(),window.removeEventListener("pagehide",u))}async function w(){if(c)return c.pending;let s=c={closed:!1},p=T(s);return s.pending=p,p}async function T(s){let p="",F=b=>{!s.closed&&p!==b&&(p=b,i?.(b))},S=b=>{s.closed||(u(),i?.(b),o?.(b))},H=!1;try{let q=function(k){if(!s.closed&&(s.frame=requestAnimationFrame(q),!(document.hidden||h||e.readyState<2||e.currentTime===m||k-L<(R?40:65))))if(h=!0,L=k,m=e.currentTime,R)createImageBitmap(e).then(A=>{if(s.closed){A.close();return}R.postMessage({t:k,frame:A},[A])}).catch(U);else try{O(s.model.detectForVideo(e,k).landmarks)}catch{U()}};if(window.addEventListener("pagehide",u),!navigator.mediaDevices?.getUserMedia)throw new DOMException("\u76F8\u673A\u4E0D\u53EF\u7528","SecurityError");if(!window.DecompressionStream)throw new Error("\u9700\u8981\u66F4\u65B0\u6D4F\u89C8\u5668\u4EE5\u542F\u7528\u624B\u52BF");F("\u7B49\u5F85\u76F8\u673A\u6388\u6743");let b=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:"user"},width:{ideal:640},height:{ideal:480},frameRate:{ideal:30}},audio:!1});if(s.closed)throw b.getTracks().forEach(k=>k.stop()),N();s.stream=b,b.getVideoTracks()[0].addEventListener("ended",()=>S("\u6444\u50CF\u5934\u5DF2\u65AD\u5F00"),{once:!0}),e.playsInline=!0,e.muted=!0,e.srcObject=b,e.load();let I;try{await Promise.race([e.play(),new Promise((k,A)=>{I=setTimeout(()=>A(new Error("\u76F8\u673A\u9884\u89C8\u8D85\u65F6")),1e4),s.cancel=()=>A(N())})])}finally{clearTimeout(I),s.cancel=null}if(s.closed||(H=!0,F("\u52A0\u8F7D\u624B\u52BF\u8BC6\u522B"),me||({loader:Ee,workerCode:ze,payload:me,detector:Be}=await window.loadTracker()),s.closed)||(await mt(s),s.closed))throw N();let x=qe({video:e,overlay:t,onRotate:r,onZoom:a,onSpread:d,onStatus:F}),L=-1,m=-1,h=!1,C=0,R=s.worker,U=()=>{h=!1,++C>3&&S("\u624B\u52BF\u8BC6\u522B\u4E2D\u65AD\uFF0C\u8BF7\u91CD\u8BD5")},O=k=>{h=!1,C=0,s.closed||x(k,performance.now())};R&&(R.onerror=()=>S("\u624B\u52BF\u8BC6\u522B\u4E2D\u65AD\uFF0C\u8BF7\u91CD\u8BD5"),R.onmessage=({data:k})=>k.error?U():O(k.landmarks)),F("\u8BF7\u4E3E\u624B\u5165\u955C"),s.frame=requestAnimationFrame(q)}catch(b){if(s.closed)throw N();u();let I=ut[b.name]||(H?"\u624B\u52BF\u52A0\u8F7D\u5931\u8D25\uFF0C\u8BF7\u68C0\u67E5\u7F51\u7EDC\u6216\u6362\u7528 Safari\u3001Chrome":window.DecompressionStream?"\u6444\u50CF\u5934\u542F\u52A8\u5931\u8D25\uFF0C\u8BF7\u91CD\u8BD5":"\u8BF7\u66F4\u65B0\u6D4F\u89C8\u5668\u4EE5\u542F\u7528\u624B\u52BF");throw new Error(I,{cause:b})}}return{start:w,stop:u}}var De=["\u5728","\u6536\u5230","\u6CA1\u95EE\u9898","\u597D\u7684\u9886\u5BFC","\u6B63\u5728\u5B8C\u5584\u9A6C\u4E0A","\u4E0D\u8F9B\u82E6\u5E94\u8BE5\u505A\u7684","\u9886\u5BFC\u8FD9\u4E2A\u9A6C\u4E0A\u5C31\u597D","\u8FD9\u4E2A\u60A8\u5C31\u653E\u5FC3\u4EA4\u7ED9\u6211\u5427","\u8FD8\u6709\u54EA\u91CC\u9700\u8981\u8C03\u6574\u7684\u5417\u9886\u5BFC","\u597D\u7684","\u597D\u7684","\u597D\u7684"];var n=e=>document.getElementById(e),X=(e,t)=>n(e).querySelector(t),oe=document.body,f=(e,t)=>n(e).addEventListener("click",t),V=(e,t)=>n(e).setAttribute("aria-pressed",String(t)),D=n("webgl"),_=n("controls"),be=window.holiday,pt=be.home,ye=new URLSearchParams(location.search),l=xe(),He=0;function ue(e){clearTimeout(He),n("hint").textContent=e,n("hint").classList.add("visible"),He=setTimeout(()=>n("hint").classList.remove("visible"),3200)}var ce={};function Ke(e){return window[e]?Promise.resolve(window[e]):(ce[e]||(ce[e]=new Promise((t,r)=>{let a=document.createElement("script"),d=n("data-"+e),i=()=>{clearTimeout(c),a.remove(),window[e]?t(window[e]):o()},o=()=>{clearTimeout(c),a.remove(),r(new Error("\u8D44\u6E90\u52A0\u8F7D\u5931\u8D25"))},c=setTimeout(o,e==="HandDelivery"?65e3:22e3);d?(a.text=d.textContent,document.head.appendChild(a),i()):(a.async=!0,a.onload=i,a.onerror=o,a.src=be[e],document.head.appendChild(a))}).catch(t=>{throw delete ce[e],t})),ce[e])}window.loadTracker=()=>Ke("HandDelivery");function Ve(e,t){let r=l;e.moving=r.moving,e.spread=r.spread,e.zoom(r.snapshot.zoom),r.dispose(),l=e,W>=0&&W<12&&!y.length&&l.focus(W),oe.dataset.mode=t}function Ne(){ye.has("lite")||!window.WebGL2RenderingContext||Ke("SceneDelivery").then(e=>{D.getContext("webgl2",{alpha:!0,antialias:!0,stencil:!0,powerPreference:"high-performance"})&&Ve(e.makeWorld(D),"full")}).catch(()=>{oe.dataset.mode="lite"})}D.addEventListener("webglcontextlost",()=>{oe.dataset.mode==="full"&&Ve(xe(),"lite")});function $e(e){e.showModal?e.showModal():e.setAttribute("open","")}function Z(e){e.close?e.close():e.removeAttribute("open")}var g=n("speaker"),v=ye.get("v")==="warm"?"warm":"spicy",K=!1,Ce=!1,J=-1,y=[],je,Te,fe,W=-9,he=0,P=!1,le=!0,we=-1,M=null,Ye=e=>String(e+1).padStart(2,"0"),Ge=()=>y.length?y:be.packs[v],ve=()=>v==="spicy"?"\u53D1\u766B\u7248":"\u795D\u798F\u7248";function Ae(){n("voiceName").textContent=y.length?"\u6211\u7684\u8BED\u97F3":J===-1?"\u70B9\u6211\u5F00\u58F0":"\u4E0B\u4E00\u53E5",n("voice").title=n("voiceName").textContent+" \xB7 "+(y.length?"\u672C\u5730\u8BED\u97F3":ve()+" AI \u5408\u6210\u7CA4\u8BED")}function ke(){oe.dataset.edition=v;for(let e of document.querySelectorAll('a[href$="show.mp4"]'))e.textContent=v==="warm"?"\u53D1\u766B\u7248\u89C6\u9891\uFF08\u542B\u7C97\u53E3\uFF09":"\u770B\u6709\u58F0\u89C6\u9891";n("specials").hidden=v!=="spicy"||y.length>0,X("switch","span").textContent=ve(),n("switch").title="\u5207\u6362\u5230"+(v==="spicy"?"\u795D\u798F\u7248":"\u53D1\u766B\u7248"),n("disclaimer").textContent=y.length?"\u672C\u673A\u5F55\u97F3 \xB7 \u4EC5\u672C\u6B21\u751F\u6548":v==="spicy"?"\u6797\u96EA AI \u5408\u6210 \xB7 \u542B\u7C97\u53E3":"\u6797\u96EA AI \u5408\u6210 \xB7 \u65E0\u7C97\u53E3",Ae()}function _e(e){try{e?K=XmasAudio.start():(XmasAudio.stop(),K=!1)}catch{K=!1}V("sound",K),n("sound").title=K?"\u5173\u95ED\u80CC\u666F\u97F3\u4E50":"\u64AD\u653E\u80CC\u666F\u97F3\u4E50",n("sound").setAttribute("aria-label",n("sound").title),e&&!K&&Ce&&ue("\u6B64\u6D4F\u89C8\u5668\u4E0D\u652F\u6301\u80CC\u666F\u97F3\u4E50\uFF0C\u4ECD\u53EF\u70B9\u5B57\u542C\u8BED\u97F3")}f("sound",()=>{Ce=!0,_e(!K)});function Le(){M&&(clearTimeout(fe),n("problem").hidden=!1,n("fileLink").href=M.src,g.controls=!0,n("native").append(g))}function Je(){n("problem").hidden=!0,g.controls=!1,n("soundHolder").append(g)}function Qe(){he++,W=-9,clearTimeout(je),clearInterval(Te),clearTimeout(fe),M=null,g.pause(),Je(),we=-1}function Y(){Qe(),P=!1,n("bless").hidden=!0,oe.classList.remove("talking"),n("voice").removeAttribute("aria-current"),l.focus(-1),XmasAudio.duck(!1),Ae()}function Ze(e){if(!M)return;let t=M.cues,r=0;for(;r+1<t.length&&e>=t[r+1][0];)r++;if(r===we)return;we=r;let[,a,d,i]=t[r],o=X("bless","p");o.textContent=a,n("meaning").textContent=le&&d||"",n("bless").classList.toggle("accent",!!i),o.classList.remove("hit"),i&&(o.offsetWidth,o.classList.add("hit"),l.pulse(1))}function Se(){if(!M)return;let e=g.currentTime||0,t=g.duration;t>0&&Number.isFinite(t)&&(n("progress").style.transform="scaleX("+Math.min(1,e/t)+")"),Ze(e+.033)}function et(){V("sequence",P),X("sequence","span").textContent=P?"\u8FDE\u64AD\u4E2D":"\u8FDE\u64AD"}function B(e,t=!1){let r=y.length>0;Qe(),P=t;let a=he,d=Ge(),i=e??J;r?i=Math.max(i,0)%d.length:i>d.length-2&&(i=0);let o=i>=12&&!r;if(W=i,!r&&i>=0&&i<12&&l.spread&&(ee(!1),l.reset()),M=d[i+(r?0:1)],J=r?(i+1)%d.length:i===11||o?0:i+1,!M){Y();return}if(et(),n("progress").style.transform="scaleX(0)",X("bless","small").textContent=r?Ye(i)+" / "+d.length+" \xB7 \u672C\u5730\u5F55\u97F3":(i<0?"\u5723\u8BDE\u6765\u7535":o?i===13?"\u6811\u9876\u8BB8\u613F":"\u793C\u76D2\u5F69\u86CB":Ye(i)+" / 12")+"  \xB7  \u6797\u96EA AI \u5408\u6210",n("bless").hidden=!1,oe.classList.add("talking"),n("voice").setAttribute("aria-current","true"),Ae(),l.pulse(),l.focus(!r&&i>=0&&i<12?i:-1),Ze(0),g.getAttribute("src")!==M.src)g.setAttribute("src",M.src);else try{g.currentTime=0}catch{}g.muted=!1;let c=()=>{he===a&&M&&g.paused&&Le()};try{let u=g.play();u?.catch&&u.catch(c)}catch{c()}fe=setTimeout(()=>{he===a&&g.currentTime===0&&Le()},6600),Te=setInterval(Se,70),!Ce&&!K&&_e(!0),XmasAudio.duck(!0)}g.addEventListener("timeupdate",Se);g.addEventListener("playing",()=>{M&&(clearTimeout(fe),Je())});g.addEventListener("error",()=>{M&&g.error&&Le()});g.addEventListener("ended",()=>{if(!M)return;clearInterval(Te),clearTimeout(fe);let e=y.length?y.length-1:11;if(P&&W<e&&!document.hidden){B(W+1,!0);return}if(P&&W===e&&!y.length&&v==="spicy"){B(12,!0);return}if(P&&W===12&&!y.length&&v==="spicy"){B(13,!1);return}XmasAudio.duck(!1),je=setTimeout(Y,1500)});var ne=()=>B(J,P);f("voice",ne);f("mute",Y);f("recoverClose",Y);f("again",()=>{M&&B(W,P)});f("skip",ne);f("sequence",()=>{P=!P,et(),P&&g.ended&&ne()});f("origin",()=>{Z(n("guide")),y.length&&se(),B(-1,!0)});f("language",()=>{le=!le,V("language",le),n("language").textContent="\u666E\u901A\u8BDD\u91CA\u4E49 \xB7 "+(le?"\u5F00":"\u5173"),M&&(we=-1,Se())});function se(){Y(),y.forEach(e=>URL.revokeObjectURL(e.src)),y=[],J=-1,n("stock").hidden=!0,X("custom","output").textContent="\u6BCF\u7248\u542B\u5F00\u573A\u548C 12 \u53E5\u56DE\u5E94",ke()}f("switch",()=>{if(y.length){se();return}Y(),v=v==="spicy"?"warm":"spicy",J=-1,ke(),ue(v==="spicy"?"\u53D1\u766B\u7248\u542B\u7C97\u53E3\uFF0C\u70B9\u91D1\u8272\u6309\u94AE\u5F00\u58F0":"\u5DF2\u5207\u6362\u81F3\u795D\u798F\u7248\uFF0C\u70B9\u91D1\u8272\u6309\u94AE\u5F00\u58F0")});f("add",()=>n("files").click());f("stock",se);n("files").onchange=()=>{let e=Array.from(n("files").files).filter(t=>t.type.startsWith("audio/")||/\.(mp3|aac|m4a|ogg|opus|wav|flac)$/i.test(t.name));if(!e.length){X("custom","output").textContent="\u8BF7\u9009\u62E9\u97F3\u9891\u6587\u4EF6";return}se(),J=0,y=e.map(t=>({src:URL.createObjectURL(t),cues:[[0,t.name.replace(/\.[^.]+$/,"").slice(0,40)]]})),n("files").value="",n("stock").hidden=!1,ke(),X("custom","output").textContent="\u5DF2\u8F7D\u5165 "+e.length+" \u6761\u5F55\u97F3"};function Re(e){B(e)}var Ie=()=>pt+(v==="warm"?"?v=warm":"");function gt(){n("shareQR").src=be.qr[v],n("urlBox").value=Ie(),n("shareNote").textContent="\u626B\u7801\u6253\u5F00"+ve()+"\uFF0C\u6216\u590D\u5236\u94FE\u63A5\u5206\u4EAB\u3002",$e(n("shareBox"))}f("giftClip",()=>{Z(n("guide")),v==="warm"&&n("switch").click(),y.length&&se(),B(12)});f("wishClip",()=>{Z(n("guide")),v==="warm"&&n("switch").click(),y.length&&se(),l.spread||ee(!0),B(13)});f("share",gt);n("systemShare").hidden=!navigator.share;f("systemShare",async()=>{if(navigator.share)try{await navigator.share({title:"\u6253\u5DE5\u4EBA\u5723\u8BDE\u6811 \xB7 "+ve(),text:"\u70B9\u4E00\u53E5\u5BA2\u6C14\u8BDD\uFF0C\u542C\u4E00\u53E5\u6253\u5DE5\u4EBA\u7684\u5FC3\u58F0\u3002"+(v==="spicy"?"\u7CA4\u8BED AI \u5408\u6210\uFF0C\u542B\u7C97\u53E3\u3002":"\u7CA4\u8BED AI \u5408\u6210\u3002"),url:Ie()});return}catch(e){if(e.name==="AbortError")return}n("shareNote").textContent="\u8BF7\u590D\u5236\u94FE\u63A5\uFF0C\u6216\u8BA9\u670B\u53CB\u626B\u7801\u6253\u5F00\u3002"});f("shutShare",()=>Z(n("shareBox")));f("copy",async()=>{let e=!1;try{await navigator.clipboard.writeText(Ie()),e=!0}catch{}if(!e){n("urlBox").select(),n("urlBox").setSelectionRange(0,1e4);try{e=document.execCommand("copy")}catch{}}n("shareNote").textContent=e?"\u5DF2\u590D\u5236\u94FE\u63A5\uFF0C\u53EF\u4EE5\u53D1\u7ED9\u670B\u53CB\u4E86\u3002":"\u8BF7\u957F\u6309\u4E0A\u65B9\u94FE\u63A5\uFF0C\u624B\u52A8\u590D\u5236\u3002"});ke();!ye.has("lite")&&!ye.has("nosoundpreload")&&(g.preload="auto",g.src=Ge()[0].src);function tt(){ee(!l.spread),l.spread&&!y.length&&v==="spicy"&&B(13)}f("light",tt);document.querySelectorAll("#paper [data-n]").forEach((e,t)=>e.addEventListener("click",r=>{(!r.detail||!ie)&&Re(t)}));De.forEach((e,t)=>{let r=document.createElement("button");r.textContent="\u300A"+e+"\u300B",r.title="\u7B2C "+(t+1)+" \u53E5",r.setAttribute("aria-label","\u542C\u7B2C "+(t+1)+" \u53E5\u300A"+e+"\u300B"),r.addEventListener("click",()=>{Z(n("guide")),Re(t)}),n("accessible").appendChild(r)});f("help",()=>$e(n("guide")));f("close",()=>Z(n("guide")));n("guide").addEventListener("click",e=>{let t=e.target.getBoundingClientRect();e.target===n("guide")&&(e.clientX<t.left||e.clientX>t.right||e.clientY<t.top||e.clientY>t.bottom)&&Z(n("guide"))});var Me=document.documentElement,nt=()=>!!(document.fullscreenElement||document.webkitFullscreenElement);f("full",async()=>{try{nt()?await(document.exitFullscreen||document.webkitExitFullscreen).call(document):await(Me.requestFullscreen||Me.webkitRequestFullscreen).call(Me)}catch{rt()}});for(let e of["fullscreenchange","webkitfullscreenchange"])document.addEventListener(e,()=>{n("full").title=nt()?"\u9000\u51FA\u5168\u5C4F":"\u5168\u5C4F\u5C55\u793A",n("full").setAttribute("aria-label",n("full").title)});document.fullscreenEnabled||document.webkitFullscreenEnabled||(n("full").title="\u9690\u85CF\u63A7\u4EF6",n("full").setAttribute("aria-label","\u9690\u85CF\u63A7\u4EF6"));function rt(){if(!_.hidden&&re){ue("\u5173\u95ED\u624B\u52BF\u540E\u53EF\u9690\u85CF\u63A7\u4EF6");return}_.hidden=!_.hidden}function ee(e){l.spread!==e&&(e?XmasAudio.celebrate():XmasAudio.chime(0)),l.spread=e,V("split",e),X("split","span").textContent=e?"\u805A\u5408\u6210\u6811":"\u7C92\u5B50\u6563\u5F00"}function at(){ee(!1),l.reset(),$(1)}function $(e){let t=l.zoom(e);n("out").disabled=t<=.52,n("in").disabled=t>=2.15}l&&(V("rotate",l.moving),f("rotate",()=>{l.moving=!l.moving,l.moving||l.face(),V("rotate",l.moving)}),f("split",()=>ee(!l.spread)),f("in",()=>$(1.16)),f("out",()=>$(1/1.16)),f("reset",at));var re=!1,pe=0;function Q(e){pe++,it.stop(),re=!1,V("camera",!1),X("camera","span").textContent="\u5F00\u542F\u624B\u52BF",n("sensor").hidden=!0,document.body.classList.remove("tracking"),n("camera").title="\u5F00\u542F\u672C\u5730\u6444\u50CF\u5934\u8BC6\u522B\u624B\u52BF",e&&ue(e)}var it=We({video:X("sensor","video"),overlay:X("sensor","canvas"),onRotate:e=>l.rotate(e),onSpread:ee,onZoom:$,onEnd:Q,onStatus:e=>n("status").textContent=e});f("camera",async()=>{if(re){Q();return}if(!l)return;let e=++pe;re=!0,V("camera",!0),X("camera","span").textContent="\u5173\u95ED\u624B\u52BF",n("camera").title="\u5173\u95ED\u624B\u52BF\u548C\u6444\u50CF\u5934",n("sensor").hidden=!1,document.body.classList.add("tracking");try{await it.start(),e===pe&&innerWidth<760&&ue("\u5355\u624B\u65CB\u8F6C \xB7 \u53CC\u624B\u7F29\u653E \xB7 \u5F20\u638C\u6563\u5F00 \xB7 \u63E1\u62F3\u805A\u5408")}catch(t){e===pe&&Q(t.message)}});f("camOff",()=>Q());window.addEventListener("pagehide",()=>{Q(),Y()});document.addEventListener("visibilitychange",()=>{document.hidden&&(re&&Q(),M&&Y())});var z=new Map,ge=0,ae=!1,ot=0,st=()=>{let[e,t]=[...z.values()];return Math.hypot(e.x-t.x,e.y-t.y)},ie=!1,de=null;function yt(e){z.size||(ie=!1,de=null),!(e.button!==0||!l)&&(e.currentTarget.setPointerCapture?.(e.pointerId),z.set(e.pointerId,{x:e.clientX,y:e.clientY}),ae=z.size!==1,ot=performance.now(),z.size===2&&(ge=st()),ae&&(ie=!0))}function wt(e){let t=z.get(e.pointerId);if(!t){if(e.pointerType==="mouse"&&l&&e.buttons===0){let d=l.hit(e.clientX/innerWidth,e.clientY/innerHeight);D.style.cursor=d!==""?"pointer":"grab"}return}D.style.cursor="grabbing";let r=e.clientX-t.x,a=e.clientY-t.y;if(!(!ae&&Math.hypot(r,a)<(e.pointerType==="mouse"?4:10)))if(ie=!0,ae=!0,t.x=e.clientX,t.y=e.clientY,z.size===2){let d=st();d>6&&ge>6&&$(d/ge),ge=d}else z.size===1&&l.rotate(r*5.5/Math.min(innerWidth,innerHeight),a*.003)}function bt(e){if(z.has(e.pointerId)){if(z.delete(e.pointerId),D.style.cursor="grab",_.hidden&&!ae){_.hidden=!1,ie=!0;return}if(ae||performance.now()-ot>850){ie=!0;return}e.currentTarget===D&&(de={x:e.clientX,y:e.clientY})}}function vt(e){if(!de)return;let{x:t,y:r}=de;de=null;let a=l.hit(t/innerWidth,r/innerHeight);a==="star"?tt():a==="gift"?v==="spicy"&&!y.length?B(12):ne():a==="santa"?ne():typeof a=="number"&&Re(a)}for(let e of[D,...document.querySelectorAll("#paper [data-n]")]){e.addEventListener("pointerdown",yt),e.addEventListener("pointermove",wt),e.addEventListener("pointerup",bt);for(let t of["pointercancel","lostpointercapture"])e.addEventListener(t,r=>z.delete(r.pointerId))}D.addEventListener("click",vt);D.addEventListener("wheel",e=>{e.preventDefault(),l&&$(Math.exp(-Math.sign(e.deltaY)*Math.min(.19,Math.abs(e.deltaY)*(e.ctrlKey?.009:.00132))))},{passive:!1});document.addEventListener("keydown",e=>{n("shareBox").open||n("guide").open||e.ctrlKey||e.metaKey||e.altKey||!l||(e.key==="Escape"&&(_.hidden?_.hidden=!1:re?Q():Y()),e.code==="KeyH"&&rt(),e.code==="KeyV"&&!e.repeat&&ne(),e.code==="KeyR"&&at(),e.code==="Space"&&e.target.tagName!=="BUTTON"&&(e.preventDefault(),e.repeat||ee(!l.spread)),(e.key==="ArrowRight"||e.key==="ArrowLeft")&&l.rotate(e.key==="ArrowRight"?.25:-.25),(e.key==="+"||e.key==="=")&&$(1.12),e.key==="-"&&$(1/1.12))});document.readyState==="loading"?document.addEventListener("DOMContentLoaded",Ne,{once:!0}):Ne();})();
+</script>
+
+<script type="text/plain" id="credits">打工人圣诞树 · 圣诞发癫专线。原创改编，粤语由 AI 合成。照片由用户提供，背景为生成式图像，配乐为原创。
+灵感与语气参考 https://www.bilibili.com/video/BV17h4y1h7sN/ 、BV11L4y1M724、BV1qu411q7j8、BV1fD4y1x7bn。公开网页不含原片音轨、参考录音或声音模型。
+Copyright 2015 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+Workday Snow. 文字轮廓转换自 Noto Sans SC.
+Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+MediaPipe Tasks Vision and Hand Landmarker © Google. Apache 2.0
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+</script>
+</body></html>
